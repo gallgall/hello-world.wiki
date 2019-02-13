@@ -63,7 +63,7 @@ This method have to be called on Main Thread. What will be happen if i forgot ca
 It sounds nonsense! But it works!
 Please let RxCocoa (or RxDataSources) help you reduce 'repeat-and-repeat' code like these.
 My code becomes:
-```
+```swift
 override func bindData() {
         viewModel = LibraryViewModel(libraryType: type)
 
