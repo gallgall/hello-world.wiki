@@ -107,4 +107,4 @@ In above code, you can see:
 - My sectioned table view's binding its cells with **Observable 1**.
 - My empty label's binding its visible with **Observable 2**.
 
-**Observable 1** & **Observable 2** can emit new event anytime. Mr. Table & Miss Label will update their state automatically. They **REACT** with changes of storming world.
+**Observable 1** & **Observable 2** can emit new event anytime. Mr. Table & Miss Label will update their state automatically. They **REACT** with changes of the storming world.
