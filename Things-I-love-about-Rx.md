@@ -9,8 +9,8 @@ Johan Cruyff said:
 I agree 100% with him, but need a little modification, so:
 > __ is simple, but it is difficult to __ simple.
 
-Because We can replace __ with so much options. Likes: "Design"/ "Cooking - cook" / "Singing - Sing"/ "Design", even "Love" 👯‍♂️, ...
-So everyday, I say to myself: "CODING is simple, but it is difficult to CODE simple." >> Keep's coding.
+Because We can replace __ with so much options. Likes: "Design"/ "Cooking - cook" / "Singing - Sing"/ "Design"  even "Love" 👯‍♂️, ...
+So everyday, I say to myself: "CODING is simple, but it is difficult to CODE simple." >> Keep's coding simple.
 
 ***
 
