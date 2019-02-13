@@ -63,8 +63,8 @@ This method have to be called on Main Thread. What will be happen if i forgot ca
 It sounds nonsense! But it works!
 Please let RxCocoa (or RxDataSources) help you reduce 'repeat-and-repeat' code like these.
 My code becomes:
-
-    override func bindData() {
+```
+override func bindData() {
         viewModel = LibraryViewModel(libraryType: type)
 
         setupLoading(list: tableView, with: viewModel)
@@ -102,6 +102,7 @@ My code becomes:
             })
             .disposed(by: disposeBag)
     }
+```
 
 In above code, you can see:
 - My sectioned table view's binding its cells with **Observable 1**.
