@@ -12,6 +12,6 @@ var name3: String!
 * Store property => in Class, Struct.
 * Computed property => in Class, Struct, Enum. 
 * Property observers (`willSet`, `didSet`, ...)
-   1. NOT be called at init (work-around by using defer but NOT encourage).
-   2. `didSet` NOT use with `get`
+ 1. NOT be called at init (work-around by using defer but NOT encourage).
+ 2. `didSet` NOT use with `get`
 * 
