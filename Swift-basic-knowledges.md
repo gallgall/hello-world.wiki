@@ -1,4 +1,8 @@
-* # Optional
+# Encapsulation
+* Obj-C: only for Class.
+* Swift: for Class, Struct, Enum.
+
+# Optional
 ```swift
 var name1: String
 var name2: String?
@@ -11,7 +15,14 @@ var name3: String!
 # Property
 * Store property => in Class, Struct.
 * Computed property => in Class, Struct, Enum. 
-* Property observers (`willSet`, `didSet`, ...)
+* Property observers (`willSet`, `didSet`)
   1. NOT be called at init (work-around by using defer but NOT encourage).
-  2. `didSet` NOT use with `get`
-* 
+  2. `didSet`, `willSet` CANNOT use with `get`.
+
+# Enum
+* Any enum with string, integer or floating-point raw type => auto conforms RawRepresentable.
+  1. Integer enum: start from `0`.
+* Associated values:
+```swift
+case iphone(os: String)
+```
