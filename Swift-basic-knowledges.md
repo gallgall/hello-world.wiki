@@ -1,3 +1,15 @@
+#Optional
+```swift
+var name1: String
+var name2: String?
+var name3: String!
+```
+* name1: does NOT have any change to be `nil`.
+* name2: marks as optional, need unwrap before use.
+* name3: marks as optional, NO need unwrap before use because it's be implicit forced unwrap alltimes => NOT SAFE.
+
 # Property
-* Can use for struct, class, enum.
+* Store property => in Class, Struct.
+* Computed property => in Class, Struct, Enum. 
 * Property observers (willSet, didSet): NOT be called at init (work-around by using defer but NOT encourage).
+* 
