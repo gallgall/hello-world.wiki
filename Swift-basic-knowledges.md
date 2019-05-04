@@ -26,3 +26,8 @@ var name3: String!
 ```swift
 case iphone(os: String)
 ```
+
+# @dynamicMemberLookup
+* Implement subscript(dynamicMember member: String) -> String.
+
+
