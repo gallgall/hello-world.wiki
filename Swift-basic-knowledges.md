@@ -21,6 +21,8 @@ var name3: String!
 * Type properties: properties belong to the type itself
   1. for defining values that universal to all instances of particular type.
   2. stored properties must have default value (because type itself doesn't have initializer).
+  3. `static` vs `class`: `static` properties cannot be overrided. So with stored type properties => use `class`.
+
 # Enum
 * Any enum with string, integer or floating-point raw type => auto conforms RawRepresentable.
   1. Integer enum: start from `0`.
@@ -36,4 +38,3 @@ case iphone(os: String)
 > is type whose value is copied when it's assigned to a variable or constant, or when it's passed to a function
 
 contains: all of basic types in Swift (integers, floating-point numbers, booleans, strings, arrays and dictionaries) **are implemented as structure**.
-
