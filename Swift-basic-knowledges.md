@@ -30,4 +30,7 @@ case iphone(os: String)
 # @dynamicMemberLookup
 * Implement subscript(dynamicMember member: String) -> String.
 
+# Value types
+> is type whose value is copied when it's assigned to a variable or constant, or when it's passed to a function
+
 
