@@ -18,7 +18,9 @@ var name3: String!
 * Property observers (`willSet`, `didSet`)
   1. NOT be called at init (work-around by using defer but NOT encourage).
   2. `didSet`, `willSet` CANNOT use with `get`.
-
+* Type properties: properties belong to the type itself
+  1. for defining values that universal to all instances of particular type.
+  2. stored properties must have default value (because type itself doesn't have initializer).
 # Enum
 * Any enum with string, integer or floating-point raw type => auto conforms RawRepresentable.
   1. Integer enum: start from `0`.
