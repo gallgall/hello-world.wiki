@@ -38,3 +38,6 @@ case iphone(os: String)
 > is type whose value is copied when it's assigned to a variable or constant, or when it's passed to a function
 
 contains: all of basic types in Swift (integers, floating-point numbers, booleans, strings, arrays and dictionaries) **are implemented as structure**.
+
+# Function vs Method
+> methods are just functions that are associated with a type
