@@ -60,4 +60,5 @@ Automatically inherited if:
 
 # Failable initializer
 ```swift
-init?()```
+init?()
+```
