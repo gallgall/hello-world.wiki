@@ -43,5 +43,11 @@ contains: all of basic types in Swift (integers, floating-point numbers, boolean
 > methods are just functions that are associated with a type
 
 # Designated vs Convenience initializers
-  1. Designated => primary
-    1.1. init all properties introduced by that class,
+* Designated: primary (few, common is 1)
+  1. init all properties introduced by that class.
+  2. all superclass's initializer (if need).
+* Convenience: secondary (much as you need)
+* 3 rules:
+> 1. A designated initializer must call a designated initializer from its immediate superclass.
+2. A convenience initializer must call another initializer from the same class.
+3. A convenience initializer must ultimately call a designated initializer.
