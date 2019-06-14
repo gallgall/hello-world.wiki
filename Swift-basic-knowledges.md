@@ -52,3 +52,12 @@ contains: all of basic types in Swift (integers, floating-point numbers, boolean
 > 2. A convenience initializer must call another initializer from the same class.
 > 3. A convenience initializer must ultimately call a designated initializer.
 * Swift initilalizer has 2 phases.
+
+# Automatic initializer inheritance
+Automatically inherited if:
+> Rule 1: Your subclass doesn't define any designated initializers.
+> Rule 2: Your subclass provides an implementation of all its superclass designated initializers.
+
+# Failable initializer
+```swift
+init?()```
