@@ -49,5 +49,5 @@ contains: all of basic types in Swift (integers, floating-point numbers, boolean
 * Convenience: secondary (much as you need)
 * 3 rules:
 > 1. A designated initializer must call a designated initializer from its immediate superclass.
-2. A convenience initializer must call another initializer from the same class.
-3. A convenience initializer must ultimately call a designated initializer.
+> 2. A convenience initializer must call another initializer from the same class.
+> 3. A convenience initializer must ultimately call a designated initializer.
