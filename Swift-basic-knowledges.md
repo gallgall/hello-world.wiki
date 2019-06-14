@@ -41,3 +41,7 @@ contains: all of basic types in Swift (integers, floating-point numbers, boolean
 
 # Function vs Method
 > methods are just functions that are associated with a type
+
+# Designated vs Convenience initializers
+  1. Designated => primary
+    1.1. init all properties introduced by that class,
